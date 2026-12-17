@@ -1,9 +1,9 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
+- **Họ tên: Nguyễn Văn Thi
+- **Lớp: CNTT02
+- **Link repository: https://github.com/thidz24/NguyenVanThi_B25DTCN261_CNTT02_CTDL-GT_H01_De09
 - **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):**
 
